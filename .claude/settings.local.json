@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.fingerprint.com)",
+      "Bash(python3 /tmp/add_account_check.py)",
+      "Bash(npm install *)"
+    ]
+  }
+}
